@@ -2,7 +2,7 @@ const express = require("express");
 const app = express();
 
 app.get("/", async (req, res) => {
-    res.status(200).send("Xin chào bạn");
+    res.status(200).send("Xin chào bạn! CI/CD with Docker & GitHub Actions");
 });
 
 // Start server
